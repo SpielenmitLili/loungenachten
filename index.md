@@ -1,5 +1,6 @@
-# Loungenachten
-Die Deutsche Bahn veröffentlicht nicht Zentral die Öffnungszeiten der Lounges zwischen Weihnachten und Neujahr. Man reist an und steht vor der geschlossenen Tür. Dieses Jahr nicht, denn wir Crowdsourcen das. Eine Lounge fehlt noch, gerne als Issue oder Pull Request im GitHub eintragen.
+Die Deutsche Bahn veröffentlicht nicht zentral die Öffnungszeiten der Lounges zwischen Weihnachten und Neujahr. Man reist an und steht vor der geschlossenen Tür. Dieses Jahr nicht, denn wir crowdsourcen das.
+
+Deine Lounge fehlt noch? gerne als Issue oder Pull Request im GitHub eintragen, und Bei der Stadt die Quelle verlinken bzw das Bild hochladen.
 
 [Änderungen Vorschlagen](https://github.com/sanojkl/loungenachten)
 
@@ -18,7 +19,7 @@ Die Deutsche Bahn veröffentlicht nicht Zentral die Öffnungszeiten der Lounges 
 | Hannover            | 06-16  | 08-18  | 08-18  | 06-16  | 10-21:30 |
 | Köln                |        |        |        |        |          |
 | Leipzig             |        |        |        |        |          |
-| Mannheim            | 07-16  | 08-18  | 08-18  | 07-16  | 10-21    |
+| [Mannheim](https://zug.network/@Lili/117728009710710691)            | 07-16  | 08-18  | 08-18  | 07-16  | 10-21    |
 | München             |        |        |        |        |          |
 | Nürnberg            |        |        |        |        |          |
 | Stuttgart           |        |        |        |        |          |
