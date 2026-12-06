@@ -8,18 +8,18 @@ Deine Lounge fehlt noch? gerne als Issue oder Pull Request im GitHub eintragen, 
 
 ## 2026
 
-|                                                | 24.12. | 25.12. | 26.12. | 31.12. | 01.01.   |
-|------------------------------------------------|--------|--------|--------|--------|----------|
-| [Berlin](/sources2026/Berlin.jpeg)             | 06-16  | 06-18  | 06-18  | 06-16  | 10-22    |
-| Dresden                                        |        |        |        |        |          |
-| Düsseldorf                                     |        |        |        |        |          |
-| [Frankfurt(Main) Hbf](/sources2026/frankfurt.jpg)                            | 06-16  | 06-18  | 06-18  | 06-16  | 10-22    |
-| Frankfurt Flughafen                            |        |        |        |        |          |
-| Hamburg                                        |        |        |        |        |          |
-| [Hannover](/sources2026/hannover.jpeg)         | 06-16  | 08-18  | 08-18  | 06-16  | 10-21:30 |
-| [Köln](/sources2026/koeln.jpeg)                 | 06:30-16 | 07-18 | 07-18 | 06:30-16 | 10-21 |
-| Leipzig                                        |        |        |        |        |          |
-| [Mannheim](https://zug.network/@Lili/117728009710710691)            | 07-16  | 08-18  | 08-18  | 07-16  | 10-21    |
+|                                                | 24.12.   | 25.12. | 26.12. | 31.12.   | 01.01.   |
+|------------------------------------------------|----------|--------|--------|----------|----------|
+| [Berlin](/sources2026/Berlin.jpeg)             | 06-16    | 06-18  | 06-18  | 06-16    | 10-22    |
+| Dresden                                        |          |        |        |          |          |
+| Düsseldorf                                     |          |        |        |          |          |
+| [Frankfurt(Main) Hbf](/sources2026/frankfurt.jpg)| 06-16  | 06-18  | 06-18  | 06-16    | 10-22    |
+| [Frankfurt Flughafen](/sources2026/fflf.jpeg)  | 06-16    | 06-18  | 06-18  | 06-16    |  10-22   |
+| Hamburg                                        |          |        |        |          |          |
+| [Hannover](/sources2026/hannover.jpeg)         | 06-16    | 08-18  | 08-18  | 06-16    | 10-21:30 |
+| [Köln](/sources2026/koeln.jpeg)                | 06:30-16 | 07-18  | 07-18  | 06:30-16 | 10-21    |
+| Leipzig                                        |          |        |        |        |            |
+| [Mannheim](https://zug.network/@Lili/117728009710710691)  | 07-16  | 08-18  | 08-18  | 07-16  | 10-21    |
 | München                                        |        |        |        |        |          |
 | Nürnberg                                       |        |        |        |        |          |
 | Stuttgart                                      |        |        |        |        |          |
