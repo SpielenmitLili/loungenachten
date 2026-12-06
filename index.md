@@ -22,4 +22,4 @@ Deine Lounge fehlt noch? gerne als Issue oder Pull Request im GitHub eintragen, 
 | [Mannheim](https://zug.network/@Lili/117728009710710691)  | 07-16  | 08-18  | 08-18  | 07-16  | 10-21    |
 | München                                        |        |        |        |        |          |
 | Nürnberg                                       |        |        |        |        |          |
-| Stuttgart                                      |        |        |        |        |          |
+| [Stuttgart](/sources2026/ts.jpeg)              | 06-16  | 08-18  | 08-18  | 06-16  | 10-20    |
